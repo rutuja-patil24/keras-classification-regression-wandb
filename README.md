@@ -57,4 +57,3 @@ Classifies 32×32 images into 10 categories (airplane, automobile, bird, cat, de
 
 Open a notebook in Google Colab and run all cells. A GPU runtime speeds up the LSTM and CNN (**Runtime → Change runtime type**). Logging to W&B asks for your own W&B API key when the notebook starts.
 
-Completed for CMPE 258 (Deep Learning), MS Software Engineering, San José State University (Spring 2025).
